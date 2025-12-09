@@ -1,0 +1,23 @@
+.list-section {
+  margin-bottom: 4rem;
+}
+
+.list-section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 2rem 0;
+  color: #1a1a1a;
+}
+
+.list-section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .list-section-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

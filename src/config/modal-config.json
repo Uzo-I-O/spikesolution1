@@ -1,0 +1,83 @@
+{
+  "enquiryModal": {
+    "type": "EnquiryModal",
+    "title": "Property Enquiry",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Full Name",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter your full name"
+      },
+      {
+        "name": "email",
+        "label": "Email Address",
+        "type": "email",
+        "required": true,
+        "placeholder": "your.email@example.com"
+      },
+      {
+        "name": "phone",
+        "label": "Phone Number",
+        "type": "tel",
+        "required": false,
+        "placeholder": "+1 (555) 000-0000"
+      },
+      {
+        "name": "message",
+        "label": "Message",
+        "type": "textarea",
+        "required": true,
+        "placeholder": "Tell us about your interest in this property..."
+      }
+    ],
+    "actions": [
+      { "type": "submit", "label": "Send Enquiry", "variant": "primary" },
+      { "type": "cancel", "label": "Cancel", "variant": "secondary" }
+    ]
+  },
+  "contactModal": {
+    "type": "ContactModal",
+    "title": "Contact Us",
+    "fields": [
+      {
+        "name": "subject",
+        "label": "Subject",
+        "type": "select",
+        "required": true,
+        "options": [
+          { "value": "general", "label": "General Inquiry" },
+          { "value": "support", "label": "Support" },
+          { "value": "sales", "label": "Sales" }
+        ]
+      },
+      {
+        "name": "name",
+        "label": "Your Name",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter your name"
+      },
+      {
+        "name": "email",
+        "label": "Email",
+        "type": "email",
+        "required": true,
+        "placeholder": "your.email@example.com"
+      },
+      {
+        "name": "message",
+        "label": "Message",
+        "type": "textarea",
+        "required": true,
+        "placeholder": "How can we help you?"
+      }
+    ],
+    "actions": [
+      { "type": "submit", "label": "Send Message", "variant": "primary" },
+      { "type": "cancel", "label": "Close", "variant": "secondary" }
+    ]
+  }
+}
+

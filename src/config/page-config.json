@@ -1,0 +1,117 @@
+{
+  "propertyListings": {
+    "title": "Property Listings",
+    "sections": [
+      {
+        "component": "HeroBanner",
+        "data": {
+          "title": "Find Your Dream Home",
+          "subtitle": "Browse our curated selection of premium properties",
+          "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200"
+        }
+      },
+      {
+        "component": "ListSection",
+        "data": {
+          "title": "Featured Properties",
+          "items": [
+            {
+              "card": {
+                "variant": "property",
+                "media": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400",
+                "content": {
+                  "title": "Modern Villa",
+                  "location": "Los Angeles, CA",
+                  "price": "$1,250,000",
+                  "bedrooms": 4,
+                  "bathrooms": 3,
+                  "sqft": 3200
+                },
+                "actions": [
+                  { "type": "view", "label": "View Details", "action": "view-property-1" },
+                  { "type": "enquiry", "label": "Make Enquiry", "action": "enquiry-property-1" }
+                ]
+              }
+            },
+            {
+              "card": {
+                "variant": "property",
+                "media": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400",
+                "content": {
+                  "title": "Luxury Apartment",
+                  "location": "New York, NY",
+                  "price": "$850,000",
+                  "bedrooms": 2,
+                  "bathrooms": 2,
+                  "sqft": 1800
+                },
+                "actions": [
+                  { "type": "view", "label": "View Details", "action": "view-property-2" },
+                  { "type": "enquiry", "label": "Make Enquiry", "action": "enquiry-property-2" }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "productCatalog": {
+    "title": "Product Catalog",
+    "sections": [
+      {
+        "component": "HeroBanner",
+        "data": {
+          "title": "Shop Our Collection",
+          "subtitle": "Discover amazing products at great prices",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200"
+        }
+      },
+      {
+        "component": "ListSection",
+        "data": {
+          "title": "Featured Products",
+          "items": [
+            {
+              "card": {
+                "variant": "product",
+                "media": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+                "content": {
+                  "title": "Wireless Headphones",
+                  "brand": "TechBrand",
+                  "price": "$199.99",
+                  "rating": 4.5,
+                  "reviews": 234,
+                  "inStock": true
+                },
+                "actions": [
+                  { "type": "addToCart", "label": "Add to Cart", "action": "add-product-1" },
+                  { "type": "quickView", "label": "Quick View", "action": "quickView-product-1" }
+                ]
+              }
+            },
+            {
+              "card": {
+                "variant": "product",
+                "media": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+                "content": {
+                  "title": "Smart Watch",
+                  "brand": "TechBrand",
+                  "price": "$299.99",
+                  "rating": 4.8,
+                  "reviews": 567,
+                  "inStock": true
+                },
+                "actions": [
+                  { "type": "addToCart", "label": "Add to Cart", "action": "add-product-2" },
+                  { "type": "quickView", "label": "Quick View", "action": "quickView-product-2" }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+
